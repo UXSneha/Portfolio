@@ -3,6 +3,7 @@
 snehadesign.space
 -->
 <html>
+    
 
 <head>
     <title>Bridging the AI-UX gap</title>
@@ -15,10 +16,70 @@ snehadesign.space
     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
     <script src="assets/js/ToggleTheme.js"></script>
+    <style>
+    #wrapper {
+        display: none;
+    }
+
+    #password-screen {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2em;
+    }
+
+    .password-box {
+        width: 100%;
+        max-width: 450px;
+        text-align: center;
+    }
+</style>
 </head>
 
 <body class="is-preload">
+<div id="password-screen">
+    <div class="box password-box">
 
+        <span class="icon solid fa-lock"
+              style="font-size: 2em;"></span>
+
+        <header class="major">
+            <h2>Private Case Study</h2>
+        </header>
+
+        <h3>Bridging the AI-UX Gap</h3>
+
+        <p>This case study is available for private review.
+        Please enter the password to continue.</p>
+
+        <form onsubmit="unlockPage(event)">
+            <input type="password"
+                   id="access-password"
+                   placeholder="Enter access password"
+                   required />
+
+            <br>
+
+            <button type="submit" class="primary fit">
+                Unlock Case Study
+            </button>
+        </form>
+
+        <p id="password-error" role="alert"></p>
+
+        <p>
+            <a href="mailto:uxsneha@gmail.com">
+                Request Access
+            </a>
+        </p>
+
+        <a href="index.html" class="button small">
+            Back to Portfolio
+        </a>
+
+    </div>
+</div>
     <!-- Wrapper -->
     <div id="wrapper">
         <!-- Header -->
@@ -38,19 +99,12 @@ snehadesign.space
 
         <!-- Menu -->
         <nav id="menu">
-            <h3> Case Studies
+            <h3> Menu
             </h3>
             <ul class="links">
 
-                <li> <a href="aiux.html"> Bridging the AI-UX gap</a>  </li>
-                <li> <a href="beyondthecards.html">Cards to Tables </a> </li>
-                <li> <a href="chatbotchronicles.html">💬 Chatbot Chronicles 💬 </a> </li>
-
-                <li><a href="lendflex.html"> 🏦 LendFlex 🏦</a></li>
-                <li><a href="mediconnect.html"> 💖 MediConnect 💖</a> </li>
-                <li><a href="index.html">🚀 Others 🚀</a> </li>
-
-                <li><a href="designexperiments.html">🌐 Design Experiments 🌐</a> </li>
+              <li><a href="index.html"> Case Studies</a> </li>
+				<li><a href="designexperiments.html"> Design Experiments </a> </li>
                 <li><a href="moreaboutme.html">About Me</a></li>
                 <li><a href="Sneha_Resume.pdf" class="button small icon fit solid fa-download" target="_blank"
                         rel="noopener noreferrer">Resume</a></li>
@@ -778,6 +832,36 @@ snehadesign.space
             });
 
         </script>
+        <script>
+    const caseStudyPassword = "Design2026";
+
+    function showCaseStudy() {
+        document.getElementById("password-screen")
+            .style.display = "none";
+
+        document.getElementById("wrapper")
+            .style.display = "block";
+    }
+
+    function unlockPage(event) {
+        event.preventDefault();
+
+        const password =
+            document.getElementById("access-password").value;
+
+        if (password === caseStudyPassword) {
+            sessionStorage.setItem("aiuxAccess", "true");
+            showCaseStudy();
+        } else {
+            document.getElementById("password-error")
+                .textContent = "Incorrect password. Please try again.";
+        }
+    }
+
+    if (sessionStorage.getItem("aiuxAccess") === "true") {
+        showCaseStudy();
+    }
+</script>
 </body>
 
 </html>
