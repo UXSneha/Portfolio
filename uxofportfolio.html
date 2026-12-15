@@ -34,6 +34,10 @@
 		.palette strong, .palette span { display: block; font-size: 0.78em; line-height: 1.35; }
 		.palette span { opacity: 0.8; }
 		.logo-showcase img { display: block; width: 7em; height: 7em; object-fit: contain; margin-bottom: 1em; }
+		.yinyang { display: flex; flex-wrap: wrap; gap: 1.5em; margin: 0 0 1.5em; }
+		.yinyang figure { margin: 0; width: 11em; text-align: center; }
+		.yinyang img { display: block; width: 100%; height: auto; }
+		.yinyang figcaption { font-size: 0.8em; font-style: italic; margin-top: 0.6em; }
 	</style>
 </head>
 
@@ -213,27 +217,18 @@
 									target="_blank" rel="noopener noreferrer">HTML5 UP</a> template and reshaping it
 								page by page into something that feels like mine. Being a developer first means I
 								enjoy this part as much as the design.</p>
-						</div>
-						<div class="col-6 col-12-medium order-1-medium">
-							<figure class="sketch" data-file="images/UXP/sketch-code.jpg">
-								<img src="images/images for portfolio/pfliosketch" alt="Hand-drawn sketch of how I built the portfolio from an HTML5 UP template"
-									onerror="this.parentNode.classList.add('is-empty')" />
-								<figcaption>Sketch 2: from template to my own site</figcaption>
-							</figure>
-						</div>
-
-						<div class="col-6 col-12-medium">
-							<figure class="sketch" data-file="images/UXP/sketch-colors.jpg">
-								<img src="images/UXP/sketch-colors.jpg" alt="Hand-drawn sketch of how I chose the dark and light theme colours"
-									onerror="this.parentNode.classList.add('is-empty')" />
-								<figcaption>Sketch 3: choosing the colours</figcaption>
-							</figure>
-						</div>
-						<div class="col-6 col-12-medium">
-							<h3>Choosing the colours</h3>
+								<h3>Choosing the colours</h3>
 							<p>I could have gone black and white. But colour is where my personality shows, so I
 								hand-picked every shade and made two palettes: one for the dark theme and one for the
 								light theme.</p>
+						</div>
+						
+						<div class="col-6 col-12-medium order-1-medium">
+							<figure class="sketch" data-file="images/images for portfolio/pfliosketch.jpeg">
+								<img src="images/images for portfolio/pfliosketch.jpeg" alt="Hand-drawn sketch of how I built the portfolio from an HTML5 UP template"
+									onerror="this.parentNode.classList.add('is-empty')" />
+								<figcaption>Sketch 2: from template to my own site</figcaption>
+							</figure>
 						</div>
 					</div>
 
@@ -244,7 +239,8 @@
 						<div class="col-12">
 							<h2 id="palette">🌈 My palette</h2>
 							<p>The home page tiles cycle through these eight colours in order, so each new case study
-								picks up the next colour automatically.</p>
+								picks up the next colour automatically. They are inspired by rainbows which represent
+								 the diversity and creativity in my design work.</p>
 						</div>
 
 						<div class="col-12">
@@ -282,15 +278,49 @@
 
 					<hr class="major" />
 
+					<!-- Yin and yang + backgrounds -->
+					<div class="row gtr-200 aln-middle">
+						<div class="col-12">
+							<h2 id="yinyang">☯️ Yin and yang: day and night</h2>
+						</div>
+						<div class="col-6 col-12-medium">
+							<div class="yinyang">
+								<figure>
+									<img src="images/theme-dark.png"
+										alt="Round illustration of a sun over mountains in soft pastel colours, the light theme" />
+									<figcaption>Day: the light theme</figcaption>
+								</figure>
+								<figure>
+									<img src="images/theme-light.png"
+										alt="Round illustration of a moon and stars over mountains in neon pink, cyan and purple on deep navy, the dark theme" />
+									<figcaption>Night: the dark theme</figcaption>
+								</figure>
+							</div>
+						</div>
+						<div class="col-6 col-12-medium">
+							<p>My two themes are a yin and yang. I drew them as a single circle: the light theme is the day,
+								with a sun, mountains and soft pastels, and the dark theme is the same landscape at night, under a
+								moon and stars in neon on deep navy. Neither one is the "main" theme. They are two halves of the
+								same design.</p>
+							<p>You'll find these as the icons on the theme toggle in the header. Each one shows the world you're
+								about to switch to.</p>
+						</div>
+
+						
+					</div>
+
+					<hr class="major" />
+
 					<!-- Logo -->
 					<div class="row gtr-200 aln-middle">
 						<div class="col-12">
 							<h2 id="logo">🪶 The feather writes</h2>
 						</div>
 						<div class="col-6 col-12-medium logo-showcase">
-							<img src="images/favicon.ico" alt="My logo: a feather writing" />
-							<p>My logo is a feather writing. I drew it myself, and it stands for creativity and for me:
-								wherever I go, the feather writes.</p>
+							<img src="images/favicon.ico" alt="My logo: a coral feather writing the letter S" />
+							<p>My logo is a feather writing, and I drew it myself. The feather stands for creativity, and the
+								line it leaves behind is an S, the first letter of my name. Wherever I go, the feather
+								writes.</p>
 						</div>
 						<div class="col-6 col-12-medium">
 							<figure class="sketch" data-file="images/UXP/sketch-logo.jpg">
@@ -312,7 +342,7 @@
 								rules keeps every page consistent and makes new pages quick to add.</p>
 						</div>
 						<div class="col-6 col-12-medium">
-							<span class="image fit"><img src="images/pflio.jpg"
+							<span class="image fit"><img img src="images/mypflio.png"
 									alt="Design system elements used across the portfolio" /></span>
 						</div>
 
@@ -326,13 +356,85 @@
 						<div class="col-4 col-12-medium">
 							<h3>Light and dark themes</h3>
 							<p>Every page ships with two themes. Use the toggle in the header to switch, and the
-								site remembers your choice on your next visit. The palettes are above.</p>
+								site remembers your choice on your next visit. The palettes and the yin and yang story are above.</p>
 						</div>
 
 						<div class="col-4 col-12-medium">
 							<h3>Building blocks</h3>
 							<p>A shared library of components, from buttons and tiles to forms, keeps pages
 								consistent and cuts the time it takes to build a new one.</p>
+						</div>
+
+						<div class="col-12">
+							<hr class="major" />
+							<h3 id="forty">Where it started: Forty by HTML5 UP</h3>
+						</div>
+						<div class="col-5 col-12-medium">
+							<figure class="sketch">
+								<!-- Tip: save this image to images/forty.jpg and point src there so it never breaks -->
+								<img src="https://html5up.net/uploads/cards/forty.jpg"
+									alt="Preview of the Forty template by HTML5 UP" />
+								<figcaption>The Forty template, by <a href="https://html5up.net/forty" target="_blank"
+										rel="noopener noreferrer">HTML5 UP</a></figcaption>
+							</figure>
+						</div>
+						<div class="col-7 col-12-medium">
+							<p>Forty is built around a grid of image tiles that lead into secondary landing pages, which is
+								why my home page is a grid of case study tiles. It also gave me the full-screen menu, the
+								header and the banner. I kept that structure and changed almost everything you see: the
+								colours, the two themes, the icons and the logo.</p>
+							<p>Below are Forty's own elements, rendered live in my colours. Switch the theme in the header
+								and they change with it.</p>
+						</div>
+
+						<div class="col-6 col-12-medium">
+							<h4>Buttons</h4>
+							<ul class="actions">
+								<li><a href="#forty" class="button primary">Primary</a></li>
+								<li><a href="#forty" class="button">Default</a></li>
+								<li><a href="#forty" class="button small">Small</a></li>
+							</ul>
+							<h4>Headings and text</h4>
+							<h2>Heading 2</h2>
+							<h3>Heading 3</h3>
+							<h4>Heading 4</h4>
+							<p>Body text with <strong>bold</strong>, <em>italic</em>, <u>underline</u> and a
+								<a href="#forty">link</a>.</p>
+							<blockquote>Blockquotes stand out from the surrounding text.</blockquote>
+						</div>
+
+						<div class="col-6 col-12-medium">
+							<h4>Form fields</h4>
+							<div class="fields">
+								<div class="field">
+									<label for="demo-name">Text input</label>
+									<input type="text" id="demo-name" placeholder="Your name" />
+								</div>
+								<div class="field">
+									<label for="demo-select">Dropdown</label>
+									<select id="demo-select">
+										<option>Choose a theme</option>
+										<option>Day</option>
+										<option>Night</option>
+									</select>
+								</div>
+								<div class="field half">
+									<input type="checkbox" id="demo-check" checked />
+									<label for="demo-check">Checkbox</label>
+								</div>
+								<div class="field half">
+									<input type="radio" id="demo-radio" name="demo-radio" checked />
+									<label for="demo-radio">Radio</label>
+								</div>
+							</div>
+							<h4>List and box</h4>
+							<ul>
+								<li>Unordered list item</li>
+								<li>Another item</li>
+							</ul>
+							<div class="box">
+								<p>A box, for content that needs its own space.</p>
+							</div>
 						</div>
 					</div>
 
@@ -345,6 +447,9 @@
 				<h2 id="growing">📍 A portfolio that keeps growing</h2>
 				<p>This isn't a finished piece. Every case study I add is a milestone in my journey, so the portfolio
 					will keep changing as I do.</p>
+				<p>It's also a reference for me. I've put a lot of love into every sketch, colour and line of code, and
+					when I hit a creative block I come back here and look at what I've made. It reminds me what I'm
+					capable of and usually gets me moving again.</p>
 			</div>
 		</section>
 
