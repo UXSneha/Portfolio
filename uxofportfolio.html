@@ -2,21 +2,23 @@
 <!--
 	snehadesign.space
 -->
-<html>
+<html lang="en">
 
 <head>
-	<title>UX of Portfolio</title>
+	<title>Story behind my Portfolio | Sneha</title>
 	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" id="theme-style">
+	<!-- user-scalable=no removed so people can pinch-zoom (accessibility) -->
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="description"
+		content="The story and design thinking behind Sneha's portfolio: the projects I chose, how it is organised, and the design system that holds it together." />
+	<link rel="stylesheet" href="assets/css/main.css" id="theme-style">
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
-
+	<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+	<script src="assets/js/ToggleTheme.js"></script>
 </head>
-<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
-<link rel="icon" href="images/favicon.ico" type="image/x-icon">
-<script src="assets/js/ToggleTheme.js"></script>
 
 <body class="is-preload">
 
@@ -25,7 +27,7 @@
 
 		<!-- Header -->
 		<header id="header" class="alt">
-			<a href="index.html" class="logo"> <img src="images/favicon.ico" alt="" width="40" height="40" /></a>
+			<a href="index.html" class="logo"><img src="images/favicon.ico" alt="Home" width="40" height="40" /></a>
 			<nav>
 				<!-- Toggle Theme -->
 				<a href="#" id="theme-toggle" title="Toggle Theme">
@@ -38,555 +40,167 @@
 			</nav>
 		</header>
 
-	 <!-- Menu -->
-        <nav id="menu">
-            <h3> Menu
-            </h3>
-            <ul class="links">
-
-              <li><a href="index.html"> Case Studies</a> </li>
-				<li><a href="designexperiments.html"> Design Experiments </a> </li>
-                <li><a href="moreaboutme.html">About Me</a></li>
-                <li><a href="Sneha_Resume.pdf" class="button small icon fit solid fa-download" target="_blank"
-                        rel="noopener noreferrer">Resume</a></li>
-            </ul>
-            <ul class="actions stacked">
-                <li><a href="index.html" class="button primary fit"> 🏠 HOME 🏠</a></li>
-            </ul>
-        </nav>
-
+		<!-- Menu -->
+		<nav id="menu">
+			<h3>Menu</h3>
+			<ul class="links">
+				<li><a href="index.html">Case Studies</a></li>
+				<li><a href="designexperiments.html">Design Experiments</a></li>
+				<li><a href="moreaboutme.html">About Me</a></li>
+				<li><a href="Sneha_Resume.pdf" class="button small icon fit solid fa-download" target="_blank"
+						rel="noopener noreferrer">Resume</a></li>
+			</ul>
+			<ul class="actions stacked">
+				<li><a href="index.html" class="button primary fit">🏠 HOME 🏠</a></li>
+			</ul>
+		</nav>
 
 		<!-- Main -->
-		<div id="main" class="alt">
+		<div id="main" >
 
-			<!-- One -->
+			<!-- Intro -->
 			<section id="one">
 				<div class="inner">
 					<header class="major">
 						<h1>Story behind my Portfolio</h1>
 					</header>
 
-					<!-- Content
-					<h2 id="content">Design System: A Foundation for Consistency</h2> -->
-					<p>This portfolio is more than just a collection of projects; it's a testament to my design journey.
-						To curate this showcase, I delved deep into my professional experiences, carefully selecting
-						case studies that highlight my skills and problem-solving abilities. While respecting the
-						confidentiality agreements in place, I've distilled the essence of these projects, focusing on
-						the design challenges, innovative solutions, and measurable outcomes. By meticulously
-						documenting my design process and the insights gained, I aim to provide a comprehensive overview
-						of my capabilities and passion for creating exceptional user experiences.</p>
-					<div class="row">
+					<p>This portfolio isn't just a folder of projects. It's a reflection of how I think, what I enjoy
+						making, and how I've grown from developer to design leader. I chose each case study to show the
+						full arc: the problem, the messy middle, and what changed because of the work. Where
+						confidentiality agreements apply, I've kept the story and left out the proprietary details.</p>
 
-						<div class="col-6 col-12-small">
-							<h3>Beyond the Surface: A Design Journey
-							</h3>
-							<p>
+					<p>The site is organised around three ideas, the same three you'll see on the home page.</p>
+
+					<hr class="major" />
+
+					<!-- i Design -->
+					<div class="row gtr-200">
+						<div class="col-12">
+							<h2 id="design">💻 i Design</h2>
+							<p>My selected case studies, from enterprise workflows to consumer apps. Start with
+								whichever matches what you're curious about.</p>
+						</div>
+
+						<div class="col-6 col-12-medium">
+							<h3>Leadership and enterprise</h3>
+							<ul>
 								<li>
-									**Chatbots: A Decade of Evolution**
-									<p>A decade of designing intuitive chatbot interfaces. From simple rule-based
-										systems to advanced AI-powered conversations, I've shaped the future of
-										human-computer interaction.</p>
+									<strong><a href="AIUX.html">Leveraging AI in UX</a></strong>
+									<p>How I use AI across the design process, including the Design Intent Document
+										that keeps decisions clear from first idea to final build.</p>
 								</li>
 								<li>
-									**DIY Loan Journey**
-									<p>Simplified complex loan processes through user-centered design. By breaking down
-										information and streamlining interactions, I improved user satisfaction and
+									<strong><a href="beyondthecards.html">Beyond the Cards</a></strong>
+									<p>Simplifying a complex B2B workflow by looking past the obvious card-based
+										layout to what people actually need to get done.</p>
+								</li>
+								<li>
+									<strong><a href="lendflex.html">LendFlex</a></strong>
+									<p>Simplified a complex loan process through user-centred design. Breaking down
+										information and streamlining the form improved both satisfaction and
 										efficiency.</p>
 								</li>
 								<li>
-									**Medical Platform**
-									<p>Designed a comprehensive healthcare platform, balancing the needs of doctors and
-										patients. Optimized user experience through intuitive interfaces and efficient
-										workflows.</p>
+									<strong><a href="libraryportal.html">Library Portal Redesign</a></strong>
+									<p>Transformed a traditional corporate knowledge portal into a modern platform,
+										with better information architecture, visual design and accessibility.</p>
 								</li>
-								<li>
-									**Book My Sport**
-									<p>Revamped the court booking experience with a user-friendly mobile app.
-										Prioritized seamless navigation and real-time updates to enhance user
-										satisfaction.</p>
-								</li>
-								<li>
-									**Library Portal Redesign**
-									<p>Transformed a traditional library portal into a modern, user-centric platform.
-										Improved information architecture and visual design to enhance usability and
-										accessibility.</p>
-								</li>
-								<li>
-									**Phone and Smartwatch Productivity App**
-									<p>Created a mindful productivity app for mobile and wearable devices. Prioritized
-										user experience and data privacy to deliver a seamless and personalized
-										experience.</p>
-								</li>
-							</p>
-						</div>
-						<div class="col-6 col-12-small">
-							<h3>Design System: A Foundation for Consistency</h3>
-							<p>A design system is more than just a style guide; it’s a strategic tool for creating
-								cohesive and
-								scalable digital experiences. By establishing a comprehensive design system for my
-								portfolio,
-								I've demonstrated my ability to think holistically about design and development. This
-								system
-								ensures consistency across all my projects, streamlining the design process and
-								enhancing user
-								experience. From typography and color palettes to component libraries, every element has
-								been
-								carefully considered and documented.</p>
-							<div class="col-4"><span class="image fit"><img src="images/Idx/affm.jpg" alt="" /></span>
-							</div>
-						</div>
-						<div class="col-4 col-12-medium">
-							<h3>Typographic Hierarchy</h3>
-							<p>I've selected a versatile sans-serif font as the primary typeface for its clean and
-								modern aesthetic. To create visual hierarchy, I've established a clear hierarchy of
-								headings and body text using various font weights and sizes.</p>
-						</div>
-						<!-- Break -->
-						<div class="col-4 col-12-medium">
-							<h3>A Harmonious Color Palette</h3>
-							<p>The color palette for this design system is inspired by [inspiration]. The primary colors
-								evoke [emotion], while the secondary colors provide contrast and depth.</p>
+							</ul>
 						</div>
 
-						<div class="col-4 col-12-medium">
-							<h3>Building Blocks of Design</h3>
-							<p>To streamline the design process, I've created a comprehensive component library that
-								includes everything from basic buttons to complex forms. This library ensures
-								consistency across all pages and reduces development time.</p>
+						<div class="col-6 col-12-medium">
+							<h3>Products and conversations</h3>
+							<ul>
+								<li>
+									<strong><a href="chatbotchronicles.html">Chatbot Chronicles</a></strong>
+									<p>A decade of designing chatbots, from simple rule-based flows to AI-powered
+										conversations, and what I learned about human–computer interaction along
+										the way.</p>
+								</li>
+								<li>
+									<strong><a href="mediconnect.html">Mediconnect</a></strong>
+									<p>A healthcare platform that balances the needs of doctors and patients, with
+										interfaces and workflows that keep care services moving.</p>
+								</li>
+								<li>
+									<strong><a href="onetask.html">One Task</a></strong>
+									<p>A mindful unitasking app for phone and smartwatch, designed around focus and
+										data privacy.</p>
+								</li>
+								<li>
+									<strong><a href="bookmysport.html">Book My Sport</a></strong>
+									<p>Revamped court booking with a mobile app built around easy navigation and
+										real-time availability.</p>
+								</li>
+							</ul>
 						</div>
 					</div>
 
 					<hr class="major" />
 
-					<!-- Elements -->
-					<h2 id="elements">Elements</h2>
+					<!-- i Explore -->
+					<div class="row gtr-200">
+						<div class="col-12">
+							<h2 id="explore">🧩 i Explore</h2>
+							<p>This is where the creative side lives: freelance work, personal projects and design
+								challenges that don't fit a client brief. It's the part of the portfolio I'd miss most
+								if it were gone, because it's where I try things for the fun of it.</p>
+							<ul class="actions">
+								<li><a href="designexperiments.html" class="button">See Design Experiments</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<hr class="major" />
+
+					<!-- i Evolve -->
+					<div class="row gtr-200">
+						<div class="col-12">
+							<h2 id="evolve">😇 i Evolve</h2>
+							<p>I started out as a developer and moved into design, and that background still shapes how
+								I work. I think in systems, I care about what's feasible to build, and I enjoy mentoring
+								the people around me. The About page tells that story properly.</p>
+							<ul class="actions">
+								<li><a href="moreaboutme.html" class="button">Read my story</a></li>
+							</ul>
+						</div>
+					</div>
+
+					<hr class="major" />
+
+					<!-- Design system -->
 					<div class="row gtr-200">
 						<div class="col-6 col-12-medium">
-
-							<!-- Text stuff -->
-							<h3>Text</h3>
-							<p>This is <b>bold</b> and this is <strong>strong</strong>. This is <i>italic</i> and this
-								is <em>emphasized</em>.
-								This is <sup>superscript</sup> text and this is <sub>subscript</sub> text.
-								This is <u>underlined</u> and this is code: <code>for (;;) { ... }</code>.
-								Finally, this is a <a href="#">link</a>.</p>
-							<hr />
-							<h2>Heading Level 2</h2>
-							<h3>Heading Level 3</h3>
-							<h4>Heading Level 4</h4>
-							<hr />
-							<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi
-								integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat eu sed ante
-								lacinia sapien lorem accumsan varius montes viverra nibh in adipiscing blandit tempus
-								accumsan.</p>
-
-							<!-- Lists -->
-							<h3>Lists</h3>
-							<div class="row">
-								<div class="col-6 col-12-small">
-
-									<h4>Unordered</h4>
-									<ul>
-										<li>Dolor etiam magna etiam.</li>
-										<li>Sagittis lorem eleifend.</li>
-										<li>Felis dolore viverra.</li>
-									</ul>
-
-									<h4>Alternate</h4>
-									<ul class="alt">
-										<li>Dolor etiam magna etiam.</li>
-										<li>Sagittis lorem eleifend.</li>
-										<li>Felis feugiat viverra.</li>
-									</ul>
-
-								</div>
-								<div class="col-6 col-12-small">
-
-									<h4>Ordered</h4>
-									<ol>
-										<li>Dolor etiam magna etiam.</li>
-										<li>Etiam vel lorem sed viverra.</li>
-										<li>Felis dolore viverra.</li>
-										<li>Dolor etiam magna etiam.</li>
-										<li>Etiam vel lorem sed viverra.</li>
-										<li>Felis dolore viverra.</li>
-									</ol>
-
-									<h4>Icons</h4>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span
-													class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span
-													class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span
-													class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-github"><span
-													class="label">Github</span></a></li>
-										<li><a href="#" class="icon brands fa-dribbble"><span
-													class="label">Dribbble</span></a></li>
-										<li><a href="#" class="icon brands fa-tumblr"><span
-													class="label">Tumblr</span></a></li>
-									</ul>
-									<ul class="icons">
-										<li><a href="#" class="icon brands alt fa-twitter"><span
-													class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands alt fa-facebook-f"><span
-													class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands alt fa-instagram"><span
-													class="label">Instagram</span></a></li>
-									</ul>
-
-								</div>
-							</div>
-							<h4>Definition</h4>
-							<dl>
-								<dt>Item1</dt>
-								<dd>
-									<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit
-										adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer
-										ac pellentesque praesent. Lorem ipsum dolor.</p>
-								</dd>
-								<dt>Item2</dt>
-								<dd>
-									<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit
-										adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer
-										ac pellentesque praesent. Lorem ipsum dolor.</p>
-								</dd>
-								<dt>Item3</dt>
-								<dd>
-									<p>Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit
-										adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer
-										ac pellentesque praesent. Lorem ipsum dolor.</p>
-								</dd>
-							</dl>
-
-							<h4>Actions</h4>
-							<ul class="actions">
-								<li><a href="#" class="button primary">Default</a></li>
-								<li><a href="#" class="button">Default</a></li>
-							</ul>
-							<ul class="actions small">
-								<li><a href="#" class="button primary small">Small</a></li>
-								<li><a href="#" class="button small">Small</a></li>
-							</ul>
-							<div class="row">
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button">Default</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary small">Small</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary fit">Default</a></li>
-										<li><a href="#" class="button fit">Default</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-small">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary small fit">Small</a></li>
-										<li><a href="#" class="button small fit">Small</a></li>
-									</ul>
-								</div>
-							</div>
-
-							<h4>Pagination</h4>
-							<ul class="pagination">
-								<li><span class="button small disabled">Prev</span></li>
-								<li><a href="#" class="page active">1</a></li>
-								<li><a href="#" class="page">2</a></li>
-								<li><a href="#" class="page">3</a></li>
-								<li><span>&hellip;</span></li>
-								<li><a href="#" class="page">8</a></li>
-								<li><a href="#" class="page">9</a></li>
-								<li><a href="#" class="page">10</a></li>
-								<li><a href="#" class="button small">Next</a></li>
-							</ul>
-
-							<!-- Blockquote -->
-							<h3>Blockquote</h3>
-							<blockquote>Fringilla nisl. Donec accumsan interdum nisi, quis tincidunt felis sagittis eget
-								tempus euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing
-								eu felis iaculis volutpat ac adipiscing accumsan faucibus. Vestibulum ante ipsum primis
-								in faucibus vestibulum. Blandit adipiscing eu felis.</blockquote>
-
-							<!-- Table -->
-							<h3>Table</h3>
-
-							<h4>Default</h4>
-							<div class="table-wrapper">
-								<table>
-									<thead>
-										<tr>
-											<th>Name</th>
-											<th>Description</th>
-											<th>Price</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr>
-											<td>Item1</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item2</td>
-											<td>Vis ac commodo adipiscing arcu aliquet.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item3</td>
-											<td> Morbi faucibus arcu accumsan lorem.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item4</td>
-											<td>Vitae integer tempus condimentum.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item5</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-									</tbody>
-									<tfoot>
-										<tr>
-											<td colspan="2"></td>
-											<td>100.00</td>
-										</tr>
-									</tfoot>
-								</table>
-							</div>
-
-							<h4>Alternate</h4>
-							<div class="table-wrapper">
-								<table class="alt">
-									<thead>
-										<tr>
-											<th>Name</th>
-											<th>Description</th>
-											<th>Price</th>
-										</tr>
-									</thead>
-									<tbody>
-										<tr>
-											<td>Item1</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item2</td>
-											<td>Vis ac commodo adipiscing arcu aliquet.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item3</td>
-											<td> Morbi faucibus arcu accumsan lorem.</td>
-											<td>29.99</td>
-										</tr>
-										<tr>
-											<td>Item4</td>
-											<td>Vitae integer tempus condimentum.</td>
-											<td>19.99</td>
-										</tr>
-										<tr>
-											<td>Item5</td>
-											<td>Ante turpis integer aliquet porttitor.</td>
-											<td>29.99</td>
-										</tr>
-									</tbody>
-									<tfoot>
-										<tr>
-											<td colspan="2"></td>
-											<td>100.00</td>
-										</tr>
-									</tfoot>
-								</table>
-							</div>
-
+							<h2 id="design-system">The design system behind it</h2>
+							<p>I built this portfolio on a small design system, because I wanted the site to practise
+								what I describe in the case studies. One set of typographic, colour and component
+								rules keeps every page consistent and makes new pages quick to add.</p>
 						</div>
 						<div class="col-6 col-12-medium">
+							<span class="image fit"><img src="images/Idx/affm.jpg"
+									alt="Design system elements used across the portfolio" /></span>
+						</div>
 
-							<!-- Buttons -->
-							<h3>Buttons</h3>
-							<ul class="actions">
-								<li><a href="#" class="button primary">Primary</a></li>
-								<li><a href="#" class="button">Default</a></li>
-							</ul>
-							<div class="row">
-								<div class="col-6 col-12-xsmall">
-									<ul class="actions stacked">
-										<li><a href="#" class="button large">Large</a></li>
-										<li><a href="#" class="button">Default</a></li>
-										<li><a href="#" class="button small">Small</a></li>
-									</ul>
-								</div>
-								<div class="col-6 col-12-xsmall">
-									<ul class="actions stacked">
-										<li><a href="#" class="button primary large">Large</a></li>
-										<li><a href="#" class="button primary">Default</a></li>
-										<li><a href="#" class="button primary small">Small</a></li>
-									</ul>
-								</div>
-							</div>
-							<ul class="actions fit">
-								<li><a href="#" class="button primary fit">Fit</a></li>
-								<li><a href="#" class="button fit">Fit</a></li>
-							</ul>
-							<ul class="actions fit small">
-								<li><a href="#" class="button primary fit small">Fit + Small</a></li>
-								<li><a href="#" class="button fit small">Fit + Small</a></li>
-							</ul>
-							<ul class="actions">
-								<li><a href="#" class="button primary icon solid fa-search">Icon</a></li>
-								<li><a href="#" class="button icon solid fa-download">Icon</a></li>
-							</ul>
-							<ul class="actions">
-								<li><span class="button primary disabled">Primary</span></li>
-								<li><span class="button disabled">Default</span></li>
-							</ul>
+						<div class="col-4 col-12-medium">
+							<h3>Typographic hierarchy</h3>
+							<p>A versatile sans-serif carries the whole site for its clean, modern feel. Different
+								weights and sizes set a clear order of headings and body text, so each page can be
+								scanned before it is read.</p>
+						</div>
 
-							<!-- Form -->
-							<h3>Form</h3>
+						<div class="col-4 col-12-medium">
+							<h3>Light and dark themes</h3>
+							<p>Every page ships with two themes. Use the toggle in the header to switch, and the
+								site remembers your choice on your next visit.</p>
+							<!-- TODO (Sneha): add one or two lines on what inspired your palette
+							     and what the primary and accent colours are meant to convey. -->
+						</div>
 
-							<form method="post" action="#">
-								<div class="row gtr-uniform">
-									<div class="col-6 col-12-xsmall">
-										<input type="text" name="demo-name" id="demo-name" value=""
-											placeholder="Name" />
-									</div>
-									<div class="col-6 col-12-xsmall">
-										<input type="email" name="demo-email" id="demo-email" value=""
-											placeholder="Email" />
-									</div>
-									<!-- Break -->
-									<div class="col-12">
-										<select name="demo-category" id="demo-category">
-											<option value="">- Category -</option>
-											<option value="1">Manufacturing</option>
-											<option value="1">Shipping</option>
-											<option value="1">Administration</option>
-											<option value="1">Human Resources</option>
-										</select>
-									</div>
-									<!-- Break -->
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-low" name="demo-priority" checked>
-										<label for="demo-priority-low">Low</label>
-									</div>
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-normal" name="demo-priority">
-										<label for="demo-priority-normal">Normal</label>
-									</div>
-									<div class="col-4 col-12-small">
-										<input type="radio" id="demo-priority-high" name="demo-priority">
-										<label for="demo-priority-high">High</label>
-									</div>
-									<!-- Break -->
-									<div class="col-6 col-12-small">
-										<input type="checkbox" id="demo-copy" name="demo-copy">
-										<label for="demo-copy">Email me a copy</label>
-									</div>
-									<div class="col-6 col-12-small">
-										<input type="checkbox" id="demo-human" name="demo-human" checked>
-										<label for="demo-human">I am a human</label>
-									</div>
-									<!-- Break -->
-									<div class="col-12">
-										<textarea name="demo-message" id="demo-message" placeholder="Enter your message"
-											rows="6"></textarea>
-									</div>
-									<!-- Break -->
-									<div class="col-12">
-										<ul class="actions">
-											<li><input type="submit" value="Send Message" class="primary" /></li>
-											<li><input type="reset" value="Reset" /></li>
-										</ul>
-									</div>
-								</div>
-							</form>
-
-							<!-- Image -->
-							<h3>Image</h3>
-
-							<h4>Fit</h4>
-							<span class="image fit"><img src="images/pic03.jpg" alt="" /></span>
-							<div class="box alt">
-								<div class="row gtr-50 gtr-uniform">
-									<div class="col-4"><span class="image fit"><img src="images/pic08.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic09.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic10.jpg"
-												alt="" /></span></div>
-									<!-- Break -->
-									<div class="col-4"><span class="image fit"><img src="images/pic10.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic08.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic09.jpg"
-												alt="" /></span></div>
-									<!-- Break -->
-									<div class="col-4"><span class="image fit"><img src="images/pic09.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic10.jpg"
-												alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/pic08.jpg"
-												alt="" /></span></div>
-								</div>
-							</div>
-
-							<h4>Left &amp; Right</h4>
-							<p><span class="image left"><img src="images/pic09.jpg" alt="" /></span>Lorem ipsum dolor
-								sit accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod.
-								Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis
-								volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt
-								felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis sagittis eget. tempus
-								euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu
-								felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque
-								praesent tincidunt felis sagittis eget tempus vestibulum ante ipsum primis in faucibus
-								magna blandit adipiscing eu felis iaculis.</p>
-							<p><span class="image right"><img src="images/pic10.jpg" alt="" /></span>Lorem ipsum dolor
-								sit accumsan interdum nisi, quis tincidunt felis sagittis eget. tempus euismod.
-								Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis
-								volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent tincidunt
-								felis sagittis eget. tempus euismod. Vestibulum ante ipsum primis sagittis eget. tempus
-								euismod. Vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu
-								felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque
-								praesent tincidunt felis sagittis eget tempus vestibulum ante ipsum primis in faucibus
-								magna blandit adipiscing eu felis iaculis.</p>
-
-							<!-- Box -->
-							<h3>Box</h3>
-							<div class="box">
-								<p>Felis sagittis eget tempus primis in faucibus vestibulum. Blandit adipiscing eu felis
-									iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque
-									praesent tincidunt felis sagittis eget. tempus euismod. Magna sed etiam ante ipsum
-									primis in faucibus vestibulum. Blandit adipiscing eu ipsum primis in faucibus
-									vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu
-									faucibus lorem ipsum.</p>
-							</div>
-
-							<!-- Preformatted Code -->
-							<h3>Preformatted</h3>
-							<pre><code>i = 0;
-
-while (!deck.isInOrder()) {
-    print 'Iteration ' + i;
-    deck.shuffle();
-    i++;
-}
-
-print 'It took ' + i + ' iterations to sort the deck.';
-</code></pre>
-
+						<div class="col-4 col-12-medium">
+							<h3>Building blocks</h3>
+							<p>A shared library of components, from buttons and tiles to forms, keeps pages
+								consistent and cuts the time it takes to build a new one.</p>
 						</div>
 					</div>
 
@@ -595,75 +209,20 @@ print 'It took ' + i + ' iterations to sort the deck.';
 
 		</div>
 
-		<!-- Contact -->
-		<section id="contact">
-			<div class="inner">
-				<section>
-					<form method="post" action="#">
-						<div class="fields">
-							<div class="field half">
-								<label for="name">Name</label>
-								<input type="text" name="name" id="name" />
-							</div>
-							<div class="field half">
-								<label for="email">Email</label>
-								<input type="text" name="email" id="email" />
-							</div>
-							<div class="field">
-								<label for="message">Message</label>
-								<textarea name="message" id="message" rows="6"></textarea>
-							</div>
-						</div>
-						<ul class="actions">
-							<li><input type="submit" value="Send Message" class="primary" /></li>
-							<li><input type="reset" value="Clear" /></li>
-						</ul>
-					</form>
-				</section>
-				<section class="split">
-					<section>
-						<div class="contact-method">
-							<span class="icon solid alt fa-envelope"></span>
-							<h3>Email</h3>
-							<a href="#">information@untitled.tld</a>
-						</div>
-					</section>
-					<section>
-						<div class="contact-method">
-							<span class="icon solid alt fa-phone"></span>
-							<h3>Phone</h3>
-							<span>(000) 000-0000 x12387</span>
-						</div>
-					</section>
-					<section>
-						<div class="contact-method">
-							<span class="icon solid alt fa-home"></span>
-							<h3>Address</h3>
-							<span>1234 Somewhere Road #5432<br />
-								Nashville, TN 00000<br />
-								United States of America</span>
-						</div>
-					</section>
-				</section>
-			</div>
-		</section>
-
-
+		<!-- Next -->
 		<section>
 			<ul class="actions stacked">
-				<li><a href="InfographicInterview.html" class="button primary fit"> Next : 📊 Experimenting with Infographics 📊</a>
-				</li>
+				<li><a href="InfographicInterview.html" class="button primary fit">Next: 📊 Experimenting with
+						Infographics 📊</a></li>
 			</ul>
-
 		</section>
 
 		<!-- Footer -->
 		<footer id="footer">
 			<div class="inner">
-
 				<ul class="copyright">
-					<li>&copy; 2025 </li>
-					<li> | 🌟 Designed & Coded with Passion | 🌈 My Spectrum of Creative Projects..</a></li>
+					<li>&copy; 2025</li>
+					<li>Coded with Passion. 🌈 My Spectrum of Selected Projects.</li>
 				</ul>
 			</div>
 		</footer>
@@ -693,9 +252,9 @@ print 'It took ' + i + ' iterations to sort the deck.';
 				lightModeIcon.style.display = "inline";
 			}
 
-			// Toggle the theme on logo click
+			// Toggle the theme on icon click
 			themeToggle.addEventListener("click", function (event) {
-				event.preventDefault(); // Prevent default link behavior
+				event.preventDefault();
 				if (themeStyle.getAttribute("href") === "assets/css/main.css") {
 					themeStyle.setAttribute("href", "assets/css/main2.css");
 					darkModeIcon.style.display = "none";
@@ -710,7 +269,8 @@ print 'It took ' + i + ' iterations to sort the deck.';
 			});
 		});
 	</script>
-	<script>// Show the button when user scrolls down
+	<script>
+		// Show the button when user scrolls down
 		window.onscroll = function () {
 			let goUpBtn = document.getElementById("goUpBtn");
 			if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
@@ -725,8 +285,8 @@ print 'It took ' + i + ' iterations to sort the deck.';
 			window.scrollTo({ top: 0, behavior: "smooth" });
 		}
 	</script>
-	<button id="goUpBtn" onclick="scrollToTop()">⬆</button>
-	
+	<button id="goUpBtn" onclick="scrollToTop()" aria-label="Back to top">⬆</button>
+
 </body>
 
 </html>
