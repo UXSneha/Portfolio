@@ -18,6 +18,23 @@
 	<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
 	<link rel="icon" href="images/favicon.ico" type="image/x-icon">
 	<script src="assets/js/ToggleTheme.js"></script>
+	<style>
+		/* Hand-drawn sketch frames: show a dashed placeholder until the image file exists */
+		.sketch { margin: 0 0 1.5em; }
+		.sketch img { display: block; width: 100%; height: auto; border-radius: 0.35em; }
+		.sketch figcaption { font-size: 0.8em; font-style: italic; margin-top: 0.6em; }
+		.sketch.is-empty { min-height: 12em; display: flex; align-items: center; justify-content: center;
+			text-align: center; padding: 1em; border: 2px dashed currentColor; border-radius: 0.35em; }
+		.sketch.is-empty img { display: none; }
+		.sketch.is-empty:before { content: "\270F\FE0F  Add sketch: " attr(data-file); }
+		/* Palette swatches (fixed hex values, same in both themes) */
+		.palette { display: flex; flex-wrap: wrap; gap: 0.9em; list-style: none; margin: 0 0 2em; padding: 0; }
+		.palette li { padding: 0; width: 7em; }
+		.palette .chip { height: 3.6em; border-radius: 0.35em; border: 1px solid rgba(128, 128, 128, 0.55); margin-bottom: 0.4em; }
+		.palette strong, .palette span { display: block; font-size: 0.78em; line-height: 1.35; }
+		.palette span { opacity: 0.8; }
+		.logo-showcase img { display: block; width: 7em; height: 7em; object-fit: contain; margin-bottom: 1em; }
+	</style>
 </head>
 
 <body class="is-preload">
@@ -26,7 +43,7 @@
 	<div id="wrapper">
 
 		<!-- Header -->
-		<header id="header" >
+		<header id="header">
 			<a href="index.html" class="logo"><img src="images/favicon.ico" alt="Home" width="40" height="40" /></a>
 			<nav>
 				<!-- Toggle Theme -->
@@ -169,6 +186,123 @@
 
 					<hr class="major" />
 
+					<!-- From sketch to site -->
+					<div class="row gtr-200 aln-middle">
+						<div class="col-12">
+							<h2 id="sketches">✏️ From sketch to site</h2>
+							<p>Every part of this portfolio started on paper. These are my hand-drawn sketches of how I
+								imagined it, built it, and chose its colours.</p>
+						</div>
+
+						<div class="col-6 col-12-medium">
+							<figure class="sketch" data-file="images/UXP/sketch-vision.jpg">
+								<img src="images/UXP/sketch-vision.jpg" alt="Hand-drawn sketch of how I envisioned my portfolio"
+									onerror="this.parentNode.classList.add('is-empty')" />
+								<figcaption>Sketch 1: the portfolio I imagined</figcaption>
+							</figure>
+						</div>
+						<div class="col-6 col-12-medium">
+							<h3>Envisioning it</h3>
+							<p>Before I wrote any code I drew what I wanted it to be: not a résumé in web form, but a
+								place that holds my favourite projects and my creative side together.</p>
+						</div>
+
+						<div class="col-6 col-12-medium order-2-medium">
+							<h3>Coding it with passion</h3>
+							<p>I coded the site myself, starting from a free <a href="https://html5up.net"
+									target="_blank" rel="noopener noreferrer">HTML5 UP</a> template and reshaping it
+								page by page into something that feels like mine. Being a developer first means I
+								enjoy this part as much as the design.</p>
+						</div>
+						<div class="col-6 col-12-medium order-1-medium">
+							<figure class="sketch" data-file="images/UXP/sketch-code.jpg">
+								<img src="images/UXP/sketch-code.jpg" alt="Hand-drawn sketch of how I built the portfolio from an HTML5 UP template"
+									onerror="this.parentNode.classList.add('is-empty')" />
+								<figcaption>Sketch 2: from template to my own site</figcaption>
+							</figure>
+						</div>
+
+						<div class="col-6 col-12-medium">
+							<figure class="sketch" data-file="images/UXP/sketch-colors.jpg">
+								<img src="images/UXP/sketch-colors.jpg" alt="Hand-drawn sketch of how I chose the dark and light theme colours"
+									onerror="this.parentNode.classList.add('is-empty')" />
+								<figcaption>Sketch 3: choosing the colours</figcaption>
+							</figure>
+						</div>
+						<div class="col-6 col-12-medium">
+							<h3>Choosing the colours</h3>
+							<p>I could have gone black and white. But colour is where my personality shows, so I
+								hand-picked every shade and made two palettes: one for the dark theme and one for the
+								light theme.</p>
+						</div>
+					</div>
+
+					<hr class="major" />
+
+					<!-- Palette -->
+					<div class="row gtr-200">
+						<div class="col-12">
+							<h2 id="palette">🌈 My palette</h2>
+							<p>The home page tiles cycle through these eight colours in order, so each new case study
+								picks up the next colour automatically.</p>
+						</div>
+
+						<div class="col-12">
+							<h3>Dark theme</h3>
+							<ul class="palette">
+								<li><div class="chip" style="background:#5D4B8B"></div><strong>Deep Violet</strong><span>#5D4B8B</span></li>
+								<li><div class="chip" style="background:#4A3A75"></div><strong>Dark Lavender</strong><span>#4A3A75</span></li>
+								<li><div class="chip" style="background:#2A4E72"></div><strong>Muted Blue</strong><span>#2A4E72</span></li>
+								<li><div class="chip" style="background:#3C7262"></div><strong>Dark Sage Green</strong><span>#3C7262</span></li>
+								<li><div class="chip" style="background:#4F9F79"></div><strong>Forest Green</strong><span>#4F9F79</span></li>
+								<li><div class="chip" style="background:#E8BB6D"></div><strong>Soft Gold</strong><span>#E8BB6D</span></li>
+								<li><div class="chip" style="background:#F28C7F"></div><strong>Muted Coral</strong><span>#F28C7F</span></li>
+								<li><div class="chip" style="background:#D89A9A"></div><strong>Soft Brick Red</strong><span>#D89A9A</span></li>
+							</ul>
+							<p>Links and highlights use two cyans, <strong>#9BF1FF</strong> and <strong>#53E3FB</strong>,
+								on a black background.</p>
+						</div>
+
+						<div class="col-12">
+							<h3>Light theme</h3>
+							<ul class="palette">
+								<li><div class="chip" style="background:#B9A0D3"></div><strong>Soft Violet</strong><span>#B9A0D3</span></li>
+								<li><div class="chip" style="background:#9A7BB5"></div><strong>Lavender</strong><span>#9A7BB5</span></li>
+								<li><div class="chip" style="background:#6C86B3"></div><strong>Dusty Blue</strong><span>#6C86B3</span></li>
+								<li><div class="chip" style="background:#88C7A2"></div><strong>Soft Green</strong><span>#88C7A2</span></li>
+								<li><div class="chip" style="background:#A0E2A9"></div><strong>Light Mint</strong><span>#A0E2A9</span></li>
+								<li><div class="chip" style="background:#FFCC80"></div><strong>Subtle Yellow</strong><span>#FFCC80</span></li>
+								<li><div class="chip" style="background:#FF9A8B"></div><strong>Subtle Peach</strong><span>#FF9A8B</span></li>
+								<li><div class="chip" style="background:#F1A0A0"></div><strong>Soft Red</strong><span>#F1A0A0</span></li>
+							</ul>
+							<p>Links and highlights use deep and bright blues, <strong>#00344D</strong> and
+								<strong>#3BA1C4</strong>, on a white background.</p>
+						</div>
+					</div>
+
+					<hr class="major" />
+
+					<!-- Logo -->
+					<div class="row gtr-200 aln-middle">
+						<div class="col-12">
+							<h2 id="logo">🪶 The feather writes</h2>
+						</div>
+						<div class="col-6 col-12-medium logo-showcase">
+							<img src="images/favicon.ico" alt="My logo: a feather writing" />
+							<p>My logo is a feather writing. I drew it myself, and it stands for creativity and for me:
+								wherever I go, the feather writes.</p>
+						</div>
+						<div class="col-6 col-12-medium">
+							<figure class="sketch" data-file="images/UXP/sketch-logo.jpg">
+								<img src="images/UXP/sketch-logo.jpg" alt="Hand-drawn sketch of my feather logo"
+									onerror="this.parentNode.classList.add('is-empty')" />
+								<figcaption>Sketch 4: the feather</figcaption>
+							</figure>
+						</div>
+					</div>
+
+					<hr class="major" />
+
 					<!-- Design system -->
 					<div class="row gtr-200">
 						<div class="col-6 col-12-medium">
@@ -178,7 +312,7 @@
 								rules keeps every page consistent and makes new pages quick to add.</p>
 						</div>
 						<div class="col-6 col-12-medium">
-							<span class="image fit"><img src="images/Idx/affm.jpg"
+							<span class="image fit"><img src="images/pflio.jpg"
 									alt="Design system elements used across the portfolio" /></span>
 						</div>
 
@@ -192,9 +326,7 @@
 						<div class="col-4 col-12-medium">
 							<h3>Light and dark themes</h3>
 							<p>Every page ships with two themes. Use the toggle in the header to switch, and the
-								site remembers your choice on your next visit.</p>
-							<!-- TODO (Sneha): add one or two lines on what inspired your palette
-							     and what the primary and accent colours are meant to convey. -->
+								site remembers your choice on your next visit. The palettes are above.</p>
 						</div>
 
 						<div class="col-4 col-12-medium">
@@ -205,9 +337,20 @@
 					</div>
 
 				</div>
+				
 			</section>
+			<!-- Growing -->
+		<section>
+			<div class="inner">
+				<h2 id="growing">📍 A portfolio that keeps growing</h2>
+				<p>This isn't a finished piece. Every case study I add is a milestone in my journey, so the portfolio
+					will keep changing as I do.</p>
+			</div>
+		</section>
 
 		</div>
+
+		
 
 		<!-- Next -->
 		<section>
@@ -222,6 +365,7 @@
 			<div class="inner">
 				<ul class="copyright">
 					<li>&copy; 2025</li>
+					<li>Template: <a href="https://html5up.net" target="_blank" rel="noopener noreferrer">HTML5 UP</a></li>
 					<li>Coded with Passion. 🌈 My Spectrum of Selected Projects.</li>
 				</ul>
 			</div>
