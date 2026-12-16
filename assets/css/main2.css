@@ -2572,8 +2572,9 @@ table tbody tr {
 	border-right: 0;
 }
 
+
 table tbody tr:nth-child(2n + 1) {
-	background-color: rgb(20, 20, 20);
+	background-color: rgba(0, 0, 0, 0.06);
 }
 
 table td {
