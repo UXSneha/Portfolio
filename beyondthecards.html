@@ -1,3 +1,4 @@
+
 <!DOCTYPE HTML>
 
 <html lang="en">
@@ -63,6 +64,42 @@
 
         table.glance tbody tr:nth-child(odd) td {
             background: rgba(128, 128, 128, .12) !important;
+        }
+
+        /* Keep headings and card content inside their containers on narrow screens */
+        h1, h2, h3, h4, h5, h6,
+        .box, .box * {
+            max-width: 100%;
+            overflow-wrap: anywhere;
+            word-break: normal;
+        }
+
+        @media screen and (max-width: 736px) {
+            .row > [class*="col-"] > .box {
+                height: auto;
+                margin-bottom: 1em;
+                padding: 1.25em;
+            }
+
+            .box h4 {
+                font-size: 1em;
+                line-height: 1.35;
+                letter-spacing: 0.08em;
+                white-space: normal;
+                overflow-wrap: anywhere;
+                margin-bottom: 0.75em;
+            }
+
+            header.major h3,
+            header.major h4 {
+                max-width: 100%;
+                white-space: normal;
+                overflow-wrap: anywhere;
+            }
+
+            #main > .inner {
+                overflow-x: hidden;
+            }
         }
     </style>
     <style>
